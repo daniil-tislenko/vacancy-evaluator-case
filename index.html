@@ -3,246 +3,181 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f2ec">
+  <meta name="theme-color" content="#f8f3ed">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Vacancy Evaluator — личный проект по созданию системы поиска и оценки вакансий на базе LLM: продуктовые решения, проверка качества и разработка с AI-инструментами.">
-  <title>Vacancy Evaluator — продуктовый кейс</title>
+  <meta name="description" content="Vacancy Evaluator — продуктовый кейс Даниила Тисленко о поиске вакансий, проверке качества AI и развитии локального приложения.">
+  <title>Vacancy Evaluator — продуктовый кейс Даниила Тисленко</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="site-header" id="top">
-    <nav class="nav wrap" aria-label="Навигация">
-      <a class="brand" href="#top" aria-label="Vacancy Evaluator — к началу страницы">
-        <img src="assets/favicon.svg" width="36" height="36" alt="">
-        <span>Vacancy <span class="brand-thin">Evaluator</span></span>
-      </a>
-      <div class="nav-links">
-        <a href="#challenge">Задача</a>
-        <a href="#decisions">Решения</a>
-        <a href="#product">Интерфейс</a>
-        <a href="#results">Проверки</a>
-        <a href="#technology">Технологии</a>
-        <a href="#contacts">Контакты</a>
-      </div>
-      <a class="nav-contact-mobile" href="#contacts">Контакты</a>
-      <a class="nav-end" href="#product">Посмотреть интерфейс <span aria-hidden="true">↓</span></a>
+  <header id="top" class="site-header">
+    <nav class="wrap nav" aria-label="Навигация">
+      <a class="brand" href="#top"><img src="assets/favicon.svg" width="32" height="32" alt="">Vacancy Evaluator</a>
+      <div class="nav-links"><a href="#product">Интерфейс</a><a href="#architecture">Архитектура</a><a href="#results">Проверки</a><a href="#contacts">Контакты</a></div>
     </nav>
   </header>
-
   <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-orb hero-orb-a" aria-hidden="true"></div>
-      <div class="hero-orb hero-orb-b" aria-hidden="true"></div>
+    <section class="hero" aria-labelledby="hero">
       <div class="wrap hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> Личный продуктовый кейс <span class="eyebrow-divider">/</span> 2026</p>
-          <h1 id="hero-title">Vacancy<br><span>Evaluator</span><span class="hero-period">.</span></h1>
-          <p class="hero-statement">От поиска вакансий — <em>к обоснованному выбору.</em></p>
-          <p class="hero-lead">Vacancy Evaluator — локальная AI-система, которая собирает вакансии, сопоставляет их требования с подтверждённым опытом и помогает решить, на какие позиции стоит откликаться, какие пропустить и что необходимо уточнить.</p>
-          <p class="hero-author"><strong>Даниил Тисленко</strong><span aria-hidden="true">·</span><a href="https://t.me/Dan_Tisl" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a></p>
-           <div class="role-line"><span class="small-dot" aria-hidden="true"></span><p><strong>Моя роль</strong> — концепция продукта, методология, архитектурные решения, организация разработки с помощью AI-инструментов, проверка качества и результатов.</p></div>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#product">Реальный интерфейс <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="#decisions">Ключевые решения <span aria-hidden="true">↓</span></a>
-          </div>
+          <p class="eyebrow">Продуктовый кейс · Даниил Тисленко</p>
+          <p class="specialization">Project Management · Business Operations · AI Product</p>
+          <h1 id="hero">Vacancy <span>Evaluator</span></h1>
+          <p class="hero-thesis">Больше карьерных возможностей. Более обоснованные решения.</p>
+          <p class="lead">Локальный AI-продукт для поиска вакансий, оценки по подтверждённому опыту и работы с рекомендациями.</p>
+          <p class="hero-role"><strong>Мой вклад.</strong> Постановка задачи, методология, архитектурные решения, организация разработки с AI и проверка качества.</p>
+          <div class="hero-actions"><a class="cta" href="#product">Посмотреть сценарий <span aria-hidden="true">↓</span></a><a href="#contacts">Связаться</a></div>
         </div>
-        <div class="hero-showcase">
+        <figure class="hero-showcase">
           <div class="product-frame">
-            <div class="frame-top"><span class="lights"><i></i><i></i><i></i></span><span>Vacancy Evaluator / рабочий интерфейс</span><span class="frame-indicator">LOCAL</span></div>
-            <button class="hero-shot zoomable" type="button" data-zoom="assets/overview.webp" data-title="Обзор вакансий — реальные данные, названия компаний обезличены" aria-label="Увеличить реальный экран списка вакансий">
-              <img src="assets/overview.webp" alt="Полный экран приложения: список вакансий, метрики, фильтры, рабочая очередь и рекомендации" width="2047" height="1014" fetchpriority="high">
-              <span class="zoom-hint" aria-hidden="true">↗ Увеличить</span>
+            <div class="frame-top"><span class="frame-lights" aria-hidden="true"><i></i><i></i><i></i></span>Реестр вакансий</div>
+            <button type="button" class="screen-button" data-zoom="assets/registry-queue.webp" data-title="Рабочая очередь Vacancy Evaluator" aria-label="Увеличить изображение рабочей очереди">
+              <img src="assets/registry-queue.webp" width="1888" height="1202" alt="Реальная рабочая очередь с вакансиями и рекомендациями">
+              <span aria-hidden="true">Увеличить ↗</span>
             </button>
           </div>
-          <div class="screenshot-meta"><span class="live-bullet"></span> Реальный интерфейс Vacancy Evaluator. Названия работодателей обезличены</div>
-        </div>
-      </div>
-      <div class="wrap hero-bottom">
-        <span>ПРОДУКТОВОЕ МЫШЛЕНИЕ</span><span>LLM И ПРОВЕРКА КАЧЕСТВА</span><span>УПРАВЛЕНИЕ РАЗРАБОТКОЙ</span><span>ПРОВЕРКА НА РЕАЛЬНЫХ ДАННЫХ</span>
+          <figcaption class="caption">Реальный интерфейс · данные адаптированы для публикации</figcaption>
+        </figure>
       </div>
     </section>
-
-    <section class="fact-strip wrap" aria-label="Факты о продукте">
-      <div class="fact"><b>2</b><span><strong>Источника вакансий</strong><small>HeadHunter и SuperJob</small></span></div>
-      <div class="fact"><b>4</b><span><strong>Направления оценки</strong><small>Опыт, отбор, карьера, условия</small></span></div>
-      <div class="fact"><b class="fact-symbol">✓</b><span><strong>Рабочий локальный продукт</strong><small>Сохранённые оценки, подборка и учёт откликов</small></span></div>
+    <section class="section wrap" aria-labelledby="value">
+      <h2 id="value">От потока объявлений к рабочей очереди</h2>
+      <ol class="flow" aria-label="Путь вакансии от поиска до решения">
+        <li>Поиск</li><li>Проверка ограничений и релевантности</li><li>Глубокая AI-оценка</li><li>Единый реестр</li><li>Решение пользователя</li>
+      </ol>
+      <div class="value-grid">
+        <article><span class="feature-icon" aria-hidden="true">↗</span><h3>Расширить поиск</h3><p>Находить вакансии за пределами персональных рекомендаций HeadHunter.</p><p class="value-proof">По найденным вакансиям были отправлены отклики.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">≡</span><h3>Повысить релевантность</h3><p>Отбирать вакансии по содержанию работы и требованиям к опыту, а не только по названию должности.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">▤</span><h3>Объединить результаты</h3><p>Работать с вакансиями, оценками и личными решениями в одном пространстве.</p></article>
+      </div>
     </section>
-
-    <section class="section challenge-section" id="challenge" aria-labelledby="challenge-title">
+    <section class="section product" id="product" aria-labelledby="product-title">
       <div class="wrap">
-        <div class="section-grid-heading">
-          <div><p class="section-index">01 / ПРОБЛЕМА И ПОДХОД</p><h2 id="challenge-title">Найти вакансию легко.<br><span>Выбрать подходящую — сложнее.</span></h2></div>
-          <p class="section-intro">Похожие названия должностей могут скрывать разные задачи и зоны ответственности. Чтобы решить, стоит ли откликаться, важно понять <strong>содержание роли, соответствие опыта, условия работы и карьерные возможности.</strong></p>
+        <h2 id="product-title">От автоматического поиска к личному решению</h2>
+        <figure class="journey">
+          <ol class="journey-steps" aria-label="Этапы целевого пользовательского сценария">
+            <li><span class="feature-icon" aria-hidden="true">▦</span><div><h3>Поиск по расписанию</h3><p>Регулярный сбор новых вакансий.</p></div></li>
+            <li><span class="feature-icon" aria-hidden="true">✳</span><div><h3>Автоматическая оценка</h3><p>Фильтрация и анализ соответствия опыту.</p></div></li>
+            <li><span class="feature-icon" aria-hidden="true">▤</span><div><h3>Готовая подборка рекомендаций</h3><p>Перспективные вакансии с аргументированной оценкой.</p></div></li>
+            <li><span class="feature-icon" aria-hidden="true">✓</span><div><h3>Личное решение</h3><p>Изучение рекомендаций и выбор вакансий для отклика.</p></div></li>
+          </ol>
+          <figcaption class="caption">Целевой пользовательский сценарий</figcaption>
+        </figure>
+        <div class="gallery">
+          <figure class="screen">
+        <button class="screen-button" type="button" data-zoom="assets/registry-queue.webp" data-title="Рабочая очередь с рекомендациями, ссылками на источники и личными отметками" aria-label="Увеличить изображение. Рабочая очередь с рекомендациями, ссылками на источники и личными отметками">
+          <img src="assets/registry-queue.webp" width="1888" height="1202" alt="Рабочая очередь с рекомендациями, ссылками на источники и личными отметками" loading="lazy">
+          <span aria-hidden="true">Увеличить ↗</span>
+        </button>
+        <figcaption><h3>Подборка рекомендаций</h3><p>Вакансии из разных запусков и случаи, где нужен ручной разбор.</p></figcaption>
+      </figure>
+      <figure class="screen">
+        <button class="screen-button" type="button" data-zoom="assets/registry-catalogue.webp" data-title="Каталог вакансий с панелью фильтров" aria-label="Увеличить изображение. Каталог вакансий с панелью фильтров">
+          <img src="assets/registry-catalogue.webp" width="1888" height="965" alt="Каталог вакансий с панелью фильтров" loading="lazy">
+          <span aria-hidden="true">Увеличить ↗</span>
+        </button>
+        <figcaption><h3>Поиск по накопленным вакансиям</h3><p>Каталог с фильтрами и примерами вакансий, по которым оценка завершена.</p></figcaption>
+      </figure>
+      <figure class="screen">
+        <button class="screen-button" type="button" data-zoom="assets/registry-dossier.webp" data-title="Досье вакансии с оценкой и личными действиями" aria-label="Увеличить изображение. Досье вакансии с оценкой и личными действиями">
+          <img src="assets/registry-dossier.webp" width="1888" height="533" alt="Досье вакансии с оценкой и личными действиями" loading="lazy">
+          <span aria-hidden="true">Увеличить ↗</span>
+        </button>
+        <figcaption><h3>Рекомендация и её основания</h3><p>Досье вакансии в управлении бизнес-процессами показывает рекомендацию, её основания и пробел в опыте.</p></figcaption>
+      </figure>
+      <figure class="screen">
+        <button class="screen-button" type="button" data-zoom="assets/registry-evidence.webp" data-title="Проверка требований по сохранённой оценке вакансии" aria-label="Увеличить изображение. Проверка требований по сохранённой оценке вакансии">
+          <img src="assets/registry-evidence.webp" width="1888" height="970" alt="Проверка требований по сохранённой оценке вакансии" loading="lazy">
+          <span aria-hidden="true">Увеличить ↗</span>
+        </button>
+        <figcaption><h3>На чём основан вывод</h3><p>На той же вакансии видно, какой опыт подтверждён и какая часть требования остаётся неподтверждённой.</p></figcaption>
+      </figure>
+      <figure class="screen">
+        <button class="screen-button" type="button" data-zoom="assets/registry-alternatives.webp" data-title="Альтернативные действия в ручном разборе" aria-label="Увеличить изображение ручного разбора">
+          <img src="assets/registry-alternatives.webp" width="1888" height="317" alt="Ручной разбор с двумя вариантами: адаптировать резюме и откликнуться или пропустить" loading="lazy">
+          <span aria-hidden="true">Увеличить ↗</span>
+        </button>
+        <figcaption><h3>Когда решение неоднозначно</h3><p>Если недостаточно оснований для однозначной рекомендации, система предлагает варианты действий, оставляя выбор пользователю.</p></figcaption>
+      </figure>
         </div>
-        <div class="flow" aria-label="Четыре этапа рабочего процесса">
-          <div class="flow-step"><span>01 / ПОИСК</span><div class="flow-icon" aria-hidden="true">⌕</div><h3>Найти</h3><p>Получить объявления из источников и сохранить их историю.</p></div>
-          <div class="flow-step"><span>02 / ОТБОР</span><div class="flow-icon" aria-hidden="true">≋</div><h3>Отобрать</h3><p>Проверить ограничения и соответствие содержанию роли.</p></div>
-          <div class="flow-step"><span>03 / ОЦЕНКА</span><div class="flow-icon" aria-hidden="true">◇</div><h3>Разобрать</h3><p>Сопоставить требования с подтверждённым опытом и целями.</p></div>
-          <div class="flow-step"><span>04 / РЕШЕНИЕ</span><div class="flow-icon" aria-hidden="true">↗</div><h3>Выбрать</h3><p>Увидеть рекомендацию с аргументами и принять своё решение.</p></div>
-        </div>
+        <p class="caption">Скриншоты действующего приложения. Данные обезличены и адаптированы для публикации.</p>
       </div>
     </section>
-
-    <section class="section decisions-section" id="decisions" aria-labelledby="decisions-title">
+    <section class="section wrap" id="architecture" aria-labelledby="architecture-title">
+      <h2 id="architecture-title">От прототипа к управляемой AI-системе</h2>
+      <div class="architecture comparison">
+        <article class="architecture-before">
+          <p class="eyebrow">Было</p>
+          <h3>Быстрый MVP</h3>
+          <ol class="prototype-flow" aria-label="Принцип работы прототипа"><li>Вакансия и опыт</li><li>Один запрос к AI</li><li>Рекомендация</li></ol>
+          <p class="architecture-result">Быстро проверил идею</p>
+          <p>Столкнулся со сложностью диагностики ошибок и развития оценки.</p>
+        </article>
+        <article class="emphasis">
+          <p class="eyebrow">Стало</p>
+          <h3>Компонентная система</h3>
+          <ul class="diagram-parts"><li>Профессиональный опыт</li><li>Перспективы прохождения отбора</li><li>Карьерная ценность</li><li>Практические условия</li></ul>
+          <div class="diagram-node">↓ Сборка итоговой рекомендации</div>
+          <p class="architecture-result">Получил управляемую архитектуру</p>
+          <p>Отдельные проверки качества, выбор моделей и повторное использование результатов.</p>
+        </article>
+        <article class="architecture-cost">
+          <h3>Компромисс</h3>
+          <p>Больше вызовов моделей и технологических зависимостей в обмен на управляемость качества и изменений.</p>
+        </article>
+        <article class="architecture-recovery"><span class="feature-icon" aria-hidden="true">↻</span><div><h3>Устойчивость к сбоям</h3><p>Незавершённую обработку можно возобновить без потери уже сохранённых совместимых результатов.</p></div></article>
+      </div>
+      <p class="caption">Концептуальная схема оценки и сборки рекомендации.</p>
+    </section>
+    <section class="section results" id="results" aria-labelledby="results-title">
       <div class="wrap">
-        <p class="section-index">02 / ПРОДУКТОВЫЕ РЕШЕНИЯ</p>
-        <div class="section-heading-inline"><h2 id="decisions-title">Три решения,<br><span>которые сформировали продукт.</span></h2><p>От определения смысла оценки — к проверке выводов LLM и надёжности реальных запусков.</p></div>
-        <div class="case-list">
-          <article class="case">
-            <div class="case-identity"><span class="case-number">01</span><span class="case-area">МЕТОДОЛОГИЯ</span><h3>Оценивать <em>содержание роли</em>, а не название должности.</h3></div>
-            <div class="case-body">
-              <div class="case-pair">
-                <div class="case-part"><span class="pair-label">ПРОБЛЕМА</span><h4>Похожие роли — разные обязанности</h4><p>Название позиции и отдельные совпадения в требованиях не позволяют оценить, насколько работа подходит кандидату.</p></div>
-                <div class="case-part solution"><span class="pair-label">РЕШЕНИЕ</span><h4>Четыре самостоятельных критерия</h4><p>Разделил профессиональное соответствие, доступность для рекрутера, карьерную ценность и условия работы.</p></div>
-              </div>
-              <p class="case-consequence"><span aria-hidden="true">↳</span> Итоговая рекомендация учитывает <strong>разные причины «да», «нет» и «нужно уточнить».</strong></p>
-            </div>
+        <h2 id="results-title">Качество и эффективность AI</h2>
+        <div class="research-grid">
+          <article class="paper">
+            <h3>Фокус на целевых вакансиях</h3>
+            <div class="metric"><strong>−44%</strong><small>вакансий для глубокого анализа</small></div>
+            <p class="case-comparison"><strong>18 → 10</strong><span>Сравнение на одной выборке из 50 вакансий</span></p>
+            <p>Первый эксперимент выявил ошибки отбора. Я разобрал спорные случаи, провёл диагностику и внедрил улучшенную версию фильтра с учётом выявленных рисков.</p>
+            <p class="study-note">Учтено восстановление технических ответов. Исходный порог риска не пройден. Итоговый ручной разбор не является независимым эталоном.</p>
           </article>
-          <article class="case">
-            <div class="case-identity"><span class="case-number">02</span><span class="case-area">LLM / КАЧЕСТВО</span><h3>От убедительного ответа LLM — <em>к проверяемому выводу.</em></h3></div>
-            <div class="case-body">
-              <div class="case-pair">
-                <div class="case-part"><span class="pair-label">ПРОБЛЕМА</span><h4>Убедительный текст не равен факту</h4><p>Модель может преувеличить опыт, неверно истолковать требования или сослаться на неподходящее доказательство.</p></div>
-                <div class="case-part solution"><span class="pair-label">РЕШЕНИЕ</span><h4>Структура, ссылки, проверки</h4><p>Разделил этапы анализа, привязал выводы к фактам опыта и ввёл проверки корректности ответов.</p></div>
-              </div>
-              <p class="case-consequence"><span aria-hidden="true">↳</span> Можно проследить цепочку <strong>«требование → подтверждение → вывод»</strong> и выявить неподтверждённое.</p>
-            </div>
+          <article class="paper">
+            <h3>Масштабируемость</h3>
+            <div class="metric"><strong>+71%</strong><small>вакансий на входе фильтра</small></div>
+            <dl class="case-pairs"><div><dt>Входной поток</dt><dd>439 → 750</dd></div><div><dt>Глубокая оценка</dt><dd>203 → 197</dd></div></dl>
+            <p class="study-note">При большем входном потоке объём глубокой оценки остался сопоставимым. Это наблюдение по двум разным запускам, причинный эффект фильтра не установлен.</p>
           </article>
-          <article class="case">
-            <div class="case-identity"><span class="case-number">03</span><span class="case-area">ЭКСПЛУАТАЦИЯ</span><h3>От отдельных успешных запусков — <em>к управляемому процессу.</em></h3></div>
-            <div class="case-body">
-              <div class="case-pair">
-                <div class="case-part"><span class="pair-label">ПРОБЛЕМА</span><h4>Модели отвечают не всегда полностью</h4><p>В ходе обработки вакансий встречались обрывы генерации, ошибки валидации и незавершённые оценки.</p></div>
-                <div class="case-part solution"><span class="pair-label">РЕШЕНИЕ</span><h4>Сохранение и контролируемое восстановление</h4><p>Организовал сохранение результатов этапов, диагностику сбоев, ограниченные повторные вызовы и контролируемое восстановление.</p></div>
-              </div>
-              <p class="case-consequence"><span aria-hidden="true">↳</span> Ошибка обработки не выдаётся за рекомендацию «пропустить»; <strong>успешные вычисления переиспользуются без ненужных повторных вызовов LLM.</strong></p>
-            </div>
+          <article class="paper quality">
+            <div><h3>Технически корректно ≠ содержательно правильно</h3></div>
+            <div class="quality-metrics"><div><strong>30/30</strong><span>ответов прошли техническую проверку</span></div><div><strong>14/30</strong><span>содержали существенные смысловые ошибки</span></div></div>
+            <p>Исторический эксперимент, показавший необходимость содержательной проверки AI-ответов.</p>
           </article>
         </div>
       </div>
     </section>
-
-    <section class="section product-section" id="product" aria-labelledby="product-title">
-      <div class="wrap">
-        <div class="section-grid-heading">
-          <div><p class="section-index">03 / РЕАЛЬНЫЙ ИНТЕРФЕЙС</p><h2 id="product-title">Что видит <span>пользователь.</span></h2></div>
-          <p class="section-intro">Интерфейс показывает сохранённые результаты поиска, оценки вакансий и собственные решения; поиск и анализ выполняются отдельно. Реальные экраны дополнены адаптированным примером; работодатели обезличены.</p>
-        </div>
-
-        <div class="product-tour">
-          <article class="tour-card" aria-labelledby="tour-title-1">
-            <header class="tour-card-header">
-              <div class="tour-ordinal"><strong>01</strong><span>ОБЗОР</span></div>
-              <h3 id="tour-title-1">Вакансии и рабочая очередь</h3>
-              <p>Результаты поиска, состояния оценок, рекомендации системы и личные отметки — рядом, но не смешиваются.</p>
-            </header>
-            <div class="tour-media">
-              <button class="tour-visual zoomable" type="button" data-zoom="assets/overview-detail.webp" data-title="Вакансии и рабочая очередь — фрагмент реального интерфейса" aria-label="Увеличить фрагмент списка вакансий">
-                <img src="assets/overview-detail.webp" loading="lazy" width="1090" height="610" alt="Фильтры, список вакансий, результаты оценки и личные решения об откликах">
-                <span class="tour-zoom-hint" aria-hidden="true">↗ Увеличить фрагмент</span>
-              </button>
-            </div>
-            <footer class="tour-card-footer"><span>Фрагмент реального интерфейса · данные работодателей обезличены</span><button class="tour-original zoomable" type="button" data-zoom="assets/overview.webp" data-title="Полный экран — вакансии и рабочая очередь">Полный экран приложения ↗</button></footer>
-          </article>
-
-          <article class="tour-card" aria-labelledby="tour-title-2">
-            <header class="tour-card-header">
-              <div class="tour-ordinal"><strong>02</strong><span>РЕКОМЕНДАЦИЯ</span></div>
-              <h3 id="tour-title-2">Что делать и почему</h3>
-              <p>Рекомендация сопровождается аргументами и вопросами, которые стоит проверить перед откликом.</p>
-            </header>
-            <div class="tour-media">
-              <button class="tour-visual zoomable" type="button" data-zoom="assets/decision-detail.webp" data-title="Рекомендация Evaluator — фрагмент реального интерфейса" aria-label="Увеличить фрагмент рекомендации Evaluator">
-                <img src="assets/decision-detail.webp" loading="lazy" width="1090" height="400" alt="Итоговая рекомендация с аргументами и вопросами для уточнения">
-                <span class="tour-zoom-hint" aria-hidden="true">↗ Увеличить фрагмент</span>
-              </button>
-            </div>
-            <footer class="tour-card-footer"><span>Фрагмент реального интерфейса · итоговое действие выбирает человек</span><button class="tour-original zoomable" type="button" data-zoom="assets/decision.webp" data-title="Полный экран — рекомендация и вопросы">Полный экран приложения ↗</button></footer>
-          </article>
-
-          <article class="tour-card" aria-labelledby="tour-title-3">
-            <header class="tour-card-header">
-              <div class="tour-ordinal"><strong>03</strong><span>ОБОСНОВАНИЕ</span></div>
-              <h3 id="tour-title-3">Требование → опыт → пробел</h3>
-              <p>Тип подтверждения показывает, какая часть требования подкреплена опытом, но не означает соответствия всему требованию.</p>
-            </header>
-            <div class="tour-media tour-media-evidence">
-              <div class="tour-evidence" aria-label="Адаптированный пример раскрытого требования и доказательств">
-                <div class="tour-requirement">
-                  <span class="tour-eyebrow">КРИТИЧЕСКОЕ ТРЕБОВАНИЕ</span>
-                  <h4>Планировать и вести проект разработки ПО</h4>
-                  <p>План работ и задачи, технические задания, контроль качества и бюджета, старт и сдача проекта.</p>
-                </div>
-                <div class="tour-evidence-grid">
-                  <div class="tour-evidence-box direct"><span class="tour-type">Прямое подтверждение</span><p>Кросс-функциональное управление бизнес-, операционными и AI-проектами: дорожная карта, ответственные, сроки, критерии готовности, задачи, приоритеты, риски, препятствия, зависимости, критический путь, подготовка пилотов и запусков.</p></div>
-                  <div class="tour-evidence-box direct"><span class="tour-type">Прямое подтверждение</span><p>Проект DQ 2.0: определение объёма работ и MVP, подготовка первой дорожной карты, распределение ответственности и сроков, критерии готовности, проектные встречи, управление зависимостями, препятствиями, рисками и критическим путём, калибровки и регламентные изменения, согласование между направлениями, подготовка пилота и запуска.</p></div>
-                  <div class="tour-evidence-box adjacent"><span class="tour-type">Смежное подтверждение</span><p>Опыт кросс-функционального управления проектами смежен с классическим управлением разработкой ПО, но не подтверждает в полном объёме руководство всем циклом разработки, релизами и инженерной поставкой программного продукта.</p></div>
-                  <div class="tour-evidence-box gap"><span class="tour-type">Оставшийся пробел и неопределённость</span><p>Подтверждены планирование и ведение кросс-функциональных проектов, включая дорожную карту, сроки, задачи, риски и подготовку пилотов. Не подтверждено самостоятельное руководство разработкой ПО по полному циклу, включая инженерную поставку и релизы. Отсутствие подтверждения не означает отсутствие способности.</p></div>
-                </div>
-              </div>
-            </div>
-            <footer class="tour-card-footer"><span>На основе реального интерфейса · представление адаптировано для публикации</span><button class="tour-original zoomable" type="button" data-zoom="assets/evidence.webp" data-title="Полный экран — проверка оснований">Посмотреть исходный экран ↗</button></footer>
-          </article>
-
-          <article class="tour-card" aria-labelledby="tour-title-4">
-            <header class="tour-card-header">
-              <div class="tour-ordinal"><strong>04</strong><span>НЕОПРЕДЕЛЁННОСТЬ</span></div>
-              <h3 id="tour-title-4">Не скрывать спорное решение</h3>
-              <p>Если две допустимые интерпретации опыта ведут к разным действиям, система показывает обе — окончательный выбор остаётся за человеком.</p>
-            </header>
-            <div class="tour-media">
-              <button class="tour-visual zoomable" type="button" data-zoom="assets/uncertainty-detail.webp" data-title="Альтернативные решения Evaluator — фрагмент реального интерфейса" aria-label="Увеличить фрагмент альтернативных решений">
-                <img src="assets/uncertainty-detail.webp" loading="lazy" width="1085" height="440" alt="Две сохранённые альтернативы — пропустить вакансию либо адаптировать резюме и откликнуться">
-                <span class="tour-zoom-hint" aria-hidden="true">↗ Увеличить фрагмент</span>
-              </button>
-            </div>
-            <footer class="tour-card-footer"><span>Фрагмент реального интерфейса · неопределённость не скрывается</span><button class="tour-original zoomable" type="button" data-zoom="assets/uncertainty.webp" data-title="Полный экран — альтернативные решения">Полный экран приложения ↗</button></footer>
-          </article>
-        </div>
-        <p class="image-footnote">Скриншоты показывают исторические результаты рабочего приложения. Пример раскрытого требования адаптирован для публикации. Названия работодателей заменены нейтральными обозначениями; исходные изображения в публичный пакет не входят.</p>
+    <section class="section wrap" id="development" aria-labelledby="development-title">
+      <div class="section-intro"><h2 id="development-title">Как я организовал разработку с AI</h2><p>От продуктовых требований и архитектурных решений до реализации, тестирования и приёмки.</p></div>
+      <div class="skills-grid">
+        <article><span class="skill-symbol" aria-hidden="true">✳</span><h3>AI-агенты</h3><p>Разделяю постановку, реализацию, тестирование и инженерное ревью. Отдельно проверяю, что результат решает задачу пользователя.</p></article>
+        <article><strong class="skill-count">12</strong><h3>Собственных Agent Skills</h3><p>Рабочие процедуры для разработки, исследований, диагностики, ревью и приёмки.</p></article>
+        <article><span class="skill-symbol" aria-hidden="true">⊞</span><h3>Собственный плагин для ChatGPT</h3><p>Собрал в Vacancy Evaluator Toolkit пять процедур из библиотеки Agent Skills.</p></article>
       </div>
-    </section>
-
-    <section class="section validation-section" id="results" aria-labelledby="results-title">
-      <div class="wrap">
-        <div class="section-grid-heading"><div><p class="section-index">04 / ПРОВЕРКА НА ПРАКТИКЕ</p><h2 id="results-title">Не просто запускал.<br><span>Проверял гипотезы и ошибки.</span></h2></div><p class="section-intro">Вместо одной красивой «точности AI» — несколько наблюдений, которые реально повлияли на решения о методологии и реализации.</p></div>
-        <div class="validation-grid">
-          <article class="validation-card"><span class="validation-topic">01 / КАЧЕСТВО LLM</span><h3>Корректный формат ещё не означает правильный вывод.</h3><div class="comparison"><div><strong>30/30</strong><span>ответов прошли технические проверки</span></div><div class="comparison-divider">≠</div><div><strong>14/30</strong><span>содержали существенные смысловые ошибки</span></div></div><p>Экспериментальная конфигурация Professional Fit, не показатель качества текущей версии. <strong>Решение:</strong> не выбирать её только по технической валидности и стоимости; профессиональные выводы требуют отдельной проверки.</p></article>
-          <article class="validation-card"><span class="validation-topic">02 / СРАВНЕНИЕ ВЕРСИЙ · 100 ВАКАНСИЙ</span><h3>Меньше нерелевантных вакансий — меньше лишних LLM-оценок</h3><div class="comparison"><div><strong>88</strong><span>предыдущая версия: направлены дальше</span></div><div class="comparison-divider">→</div><div><strong>38</strong><span>новая версия: направлены дальше</span></div></div><p><strong>50 дополнительных исключений.</strong> Более строгий отбор сокращает потенциальную нагрузку на дорогую оценку, но требует проверки возможных ошибочных исключений. Предварительный разбор признал большинство новых исключений нецелевыми; точность фильтра не измеряли.</p><p><strong>Решение:</strong> продолжить техническую подготовку новой версии с отдельной проверкой спорных случаев. Это историческое сравнение на одной выборке.</p></article>
-          <article class="validation-card"><span class="validation-topic">03 / РЕАЛЬНОЕ ИСПОЛЬЗОВАНИЕ</span><h3>Проверка потока вакансий выявила и полезный отбор, и сбои.</h3><div class="run-numbers"><div><strong>544</strong><small>прошли первичные ограничения</small></div><div><strong>246</strong><small>допущены к следующему этапу</small></div><div><strong>20</strong><small>ошибок смыслового отбора</small></div></div><p>Запуск HeadHunter 14 октября: ещё 278 вакансий признаны нецелевыми. <strong>Решение:</strong> не считать запуск полностью успешным; ошибки оставили для диагностики, не превращая их в отрицательные решения по вакансиям.</p></article>
-        </div>
-        <div class="validation-note"><span class="note-sign" aria-hidden="true">i</span><p><strong>Граница результатов:</strong> приведены разные исследования и один пример E2E, а не единая выборка. Независимая точность карьерных рекомендаций и экономия времени пока не измерены. </p></div>
+      <div class="tech-stack" aria-label="Технологии и инструменты">
+        <div><h3>AI-разработка</h3><ul class="tech-tags"><li><span class="tech-glyph" aria-hidden="true">≡</span>ChatGPT</li><li><span class="tech-glyph" aria-hidden="true">&lt;/&gt;</span>Codex</li><li><span class="tech-glyph" aria-hidden="true">›_</span>DeepSeek Harness</li></ul></div>
+        <div><h3>Приложение и данные</h3><ul class="tech-tags"><li><img class="python-logo" src="assets/tech/python-official.png" width="269" height="326" alt="">Python</li><li><span class="tech-glyph" aria-hidden="true">▤</span>SQLite</li><li><span class="tech-glyph" aria-hidden="true">▦</span>React</li><li><span class="tech-glyph" aria-hidden="true">↔</span>REST API</li></ul></div>
+        <div><h3>Модели и контроль качества</h3><ul class="tech-tags"><li><span class="tech-glyph" aria-hidden="true">◎</span>OpenRouter</li><li><span class="tech-glyph" aria-hidden="true">{ }</span>JSON Schema</li><li><span class="tech-glyph" aria-hidden="true">✓</span>Evals</li><li><span class="tech-glyph" aria-hidden="true">✓</span>GitHub Actions и CI</li></ul></div>
       </div>
+      <aside class="next autonomy"><span class="feature-icon" aria-hidden="true">▦</span>
+        <div><p class="eyebrow">Следующий этап развития</p><h3>Автономная работа AI-агента</h3><p>Подборка рекомендаций регулярно обновляется без ручного запуска поиска и дополнительных действий пользователя.</p><p class="stage-status">В процессе внедрения</p></div>
+      </aside>
     </section>
-
-    <section class="section technologies-section" id="technology" aria-labelledby="technology-title">
-      <div class="wrap tech-layout">
-        <div><p class="section-index">05 / ИНСТРУМЕНТЫ И ТЕХНОЛОГИИ</p><h2 id="technology-title">От критериев —<br><span>к работающему коду.</span></h2><p class="section-intro">Технологии подбирались под задачу: простой проверяемый процесс, сохранение истории и возможность исследовать ошибки на реальных данных.</p></div>
-        <div class="tech-categories">
-          <div class="tech-group"><h3>Приложение и данные</h3><div class="tech-tags"><span><i class="tech-icon py">Py</i> Python</span><span><i class="tech-icon db">DB</i> SQLite</span><span><i class="tech-icon js">JS</i> JavaScript</span><span><i class="tech-icon react">⚛</i> React</span><span><i class="tech-icon vite">V</i> Vite</span></div></div>
-          <div class="tech-group"><h3>LLM и интеграции</h3><div class="tech-tags"><span><i class="tech-icon open">◎</i> OpenRouter</span><span><i class="tech-icon ai">AI</i> LLM API</span><span><i class="tech-icon deep">D</i> DeepSeek</span><span><i class="tech-icon code">{ }</i> JSON Schema</span><span><i class="tech-icon api">↗</i> REST API</span></div></div>
-          <div class="tech-group"><h3>AI-assisted разработка</h3><div class="tech-tags"><span><i class="tech-icon codex">✳</i> Codex</span></div></div><div class="tech-group"><h3>Контроль изменений и качества</h3><div class="tech-tags"><span>Git / GitHub</span><span>Автоматические тесты и CI</span></div></div><div class="tech-group"><h3>Источники вакансий</h3><div class="tech-tags"><span>HeadHunter</span><span>SuperJob</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section journey-section" id="journey" aria-labelledby="journey-title">
-      <div class="wrap"><p class="section-index">06 / ИСТОРИЯ ПРОЕКТА</p><h2 id="journey-title">От личной задачи <span>к рабочему продукту.</span></h2>
-        <div class="timeline">
-          <div class="timeline-stage"><span class="timeline-date">АВГУСТ — СЕНТЯБРЬ</span><h3>Постановка задачи</h3><p>Критерии оценки, профиль фактов и первые контрольные примеры.</p></div>
-          <div class="timeline-stage"><span class="timeline-date">СЕНТЯБРЬ</span><h3>Первый процесс</h3><p>Evaluator, API источников, фильтры, SQLite и тесты.</p></div>
-          <div class="timeline-stage"><span class="timeline-date">ОКТЯБРЬ</span><h3>Проверяемая оценка</h3><p>Компонентный Evaluator v2, сравнения моделей и анализ ошибок.</p></div>
-          <div class="timeline-stage"><span class="timeline-date">НОЯБРЬ</span><h3>Локальный продукт</h3><p>Рабочий интерфейс, восстановление результатов, развитие оценщика v2.</p></div>
-        </div>
-        <div class="ownership"><div class="ownership-mark">✳</div><div><h3>Как велась разработка</h3><p>Я формулировал требования, управлял приоритетами, принимал архитектурные и продуктовые решения, проверял результаты экспериментов и изменения кода. Реализация велась с помощью <strong>Codex и других AI-инструментов</strong> с ревью и автоматическими проверками. Код и изменения проверялись через ревью, автоматические тесты и реальные запуски.</p></div></div>
-      </div>
-    </section>
-  <section class="section contact-section" id="contacts" aria-labelledby="contacts-title"><div class="wrap contact-layout"><div><p class="section-index">КОНТАКТЫ</p><h2 id="contacts-title">Даниил Тисленко</h2><p>Project Management · Business Operations · AI/LLM Workflows</p></div><div class="contact-links"><a href="https://t.me/Dan_Tisl" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="https://www.linkedin.com/in/%D0%B4%D0%B0%D0%BD%D0%B8%D0%B8%D0%BB-%D1%82%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE-1090001b0/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://spb.hh.ru/resume/7a12b406ff111500c10039ed1f3956776a5561" target="_blank" rel="noopener noreferrer">HeadHunter ↗</a><a href="https://github.com/daniil-tislenko" target="_blank" rel="noopener noreferrer">GitHub ↗</a><small>Доступ к резюме на HeadHunter зависит от настроек видимости и авторизации.</small></div></div></section>
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><div><strong>Vacancy Evaluator.</strong></div><p>Даниил Тисленко · Vacancy Evaluator · 2026</p><a href="https://github.com/daniil-tislenko" target="_blank" rel="noopener noreferrer">Профиль автора ↗</a><a href="#top">Наверх ↑</a></div></footer>
-
-  <dialog class="lightbox" aria-label="Увеличенный скриншот продукта" id="lightbox"><div class="lightbox-inner"><div class="lightbox-toolbar"><span id="lightbox-title">Экран приложения</span><div><a id="lightbox-open" href="assets/overview.webp" target="_blank" rel="noopener">Открыть в полном размере ↗</a><button id="lightbox-close" type="button" aria-label="Закрыть изображение">✕</button></div></div><img id="lightbox-image" alt=""></div></dialog>
+  <footer class="section contacts" id="contacts">
+    <div class="wrap development"><div><h2>Даниил Тисленко</h2><p>Открыт к проектам на стыке бизнеса и технологий.</p></div><div class="contact-links"><a class="contact-primary" href="https://t.me/Dan_Tisl" target="_blank" rel="noopener noreferrer">Связаться в Telegram ↗</a><a class="contact-primary" href="https://spb.hh.ru/resume/7a12b406ff111500c10039ed1f3956776a5561" target="_blank" rel="noopener noreferrer">Посмотреть резюме ↗</a><span class="contact-secondary"><a href="https://www.linkedin.com/in/%D0%B4%D0%B0%D0%BD%D0%B8%D0%B8%D0%BB-%D1%82%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE-1090001b0/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/daniil-tislenko" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span><small>Доступ к резюме на HeadHunter зависит от настроек видимости и авторизации.</small></div></div>
+  </footer>
+  <dialog class="lightbox" aria-labelledby="lightbox-title" id="lightbox">
+    <div class="lightbox-inner"><div class="lightbox-toolbar"><strong id="lightbox-title">Экран приложения</strong><a id="lightbox-open" href="assets/registry-queue.webp" target="_blank" rel="noopener">Открыть файл ↗</a><button id="lightbox-close" type="button" aria-label="Закрыть изображение" autofocus>✕</button></div><div class="lightbox-image-region" tabindex="0" role="region" aria-label="Изображение с прокруткой"><img id="lightbox-image" alt=""></div></div>
+  </dialog>
 </body>
 </html>
