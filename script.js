@@ -12,11 +12,12 @@
       label.textContent = image.alt;
       external.href = source;
       dialog.showModal();
+      dialog.querySelector('.lightbox-image-region').scrollTo(0, 0);
     });
   });
   close.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => {
     if (event.target === dialog) dialog.close();
   });
-  dialog.addEventListener('close', () => { image.removeAttribute('src'); });
+
 })();
