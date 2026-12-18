@@ -12,170 +12,88 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header id="top" class="site-header">
-    <nav class="wrap nav" aria-label="Навигация">
-      <a class="brand" href="#top"><img src="assets/favicon.svg" width="32" height="32" alt="">Vacancy Evaluator</a>
-      <div class="nav-links"><a href="#product">Интерфейс</a><a href="#architecture">Архитектура</a><a href="#results">Проверки</a><a href="#contacts">Контакты</a></div>
-    </nav>
-  </header>
-  <main>
-    <section class="hero" aria-labelledby="hero">
-      <div class="wrap hero-layout">
-        <div class="hero-copy">
-          <p class="eyebrow">Продуктовый кейс · Даниил Тисленко</p>
-          <p class="specialization">Project Management · Business Operations · AI Product</p>
-          <h1 id="hero">Vacancy <span>Evaluator</span></h1>
-          <p class="hero-thesis">Больше карьерных возможностей. Более обоснованные решения.</p>
-          <p class="lead">Локальный AI-продукт для поиска вакансий, оценки по подтверждённому опыту и работы с рекомендациями.</p>
-          <p class="hero-role"><strong>Мой вклад.</strong> Постановка задачи, методология, архитектурные решения, организация разработки с AI и проверка качества.</p>
-          <div class="hero-actions"><a class="cta" href="#product">Посмотреть сценарий <span aria-hidden="true">↓</span></a><a href="#contacts">Связаться</a></div>
-        </div>
-        <figure class="hero-showcase">
-          <div class="product-frame">
-            <div class="frame-top"><span class="frame-lights" aria-hidden="true"><i></i><i></i><i></i></span>Реестр вакансий</div>
-            <button type="button" class="screen-button" data-zoom="assets/registry-queue.webp" data-title="Рабочая очередь Vacancy Evaluator" aria-label="Увеличить изображение рабочей очереди">
-              <img src="assets/registry-queue.webp" width="1888" height="1202" alt="Реальная рабочая очередь с вакансиями и рекомендациями">
-              <span aria-hidden="true">Увеличить ↗</span>
-            </button>
-          </div>
-          <figcaption class="caption">Реальный интерфейс · данные адаптированы для публикации</figcaption>
-        </figure>
-      </div>
-    </section>
-    <section class="section wrap" aria-labelledby="value">
-      <h2 id="value">От потока объявлений к рабочей очереди</h2>
-      <ol class="flow" aria-label="Путь вакансии от поиска до решения">
-        <li>Поиск</li><li>Проверка ограничений и релевантности</li><li>Глубокая AI-оценка</li><li>Единый реестр</li><li>Решение пользователя</li>
-      </ol>
-      <div class="value-grid">
-        <article><span class="feature-icon" aria-hidden="true">↗</span><h3>Расширить поиск</h3><p>Находить вакансии за пределами персональных рекомендаций HeadHunter.</p><p class="value-proof">По найденным вакансиям были отправлены отклики.</p></article>
-        <article><span class="feature-icon" aria-hidden="true">≡</span><h3>Повысить релевантность</h3><p>Отбирать вакансии по содержанию работы и требованиям к опыту, а не только по названию должности.</p></article>
-        <article><span class="feature-icon" aria-hidden="true">▤</span><h3>Объединить результаты</h3><p>Работать с вакансиями, оценками и личными решениями в одном пространстве.</p></article>
-      </div>
-    </section>
-    <section class="section product" id="product" aria-labelledby="product-title">
-      <div class="wrap">
-        <h2 id="product-title">От автоматического поиска к личному решению</h2>
-        <figure class="journey">
-          <ol class="journey-steps" aria-label="Этапы целевого пользовательского сценария">
-            <li><span class="feature-icon" aria-hidden="true">▦</span><div><h3>Поиск по расписанию</h3><p>Регулярный сбор новых вакансий.</p></div></li>
-            <li><span class="feature-icon" aria-hidden="true">✳</span><div><h3>Автоматическая оценка</h3><p>Фильтрация и анализ соответствия опыту.</p></div></li>
-            <li><span class="feature-icon" aria-hidden="true">▤</span><div><h3>Готовая подборка рекомендаций</h3><p>Перспективные вакансии с аргументированной оценкой.</p></div></li>
-            <li><span class="feature-icon" aria-hidden="true">✓</span><div><h3>Личное решение</h3><p>Изучение рекомендаций и выбор вакансий для отклика.</p></div></li>
-          </ol>
-          <figcaption class="caption">Целевой пользовательский сценарий</figcaption>
-        </figure>
-        <div class="gallery">
-          <figure class="screen">
-        <button class="screen-button" type="button" data-zoom="assets/registry-queue.webp" data-title="Рабочая очередь с рекомендациями, ссылками на источники и личными отметками" aria-label="Увеличить изображение. Рабочая очередь с рекомендациями, ссылками на источники и личными отметками">
-          <img src="assets/registry-queue.webp" width="1888" height="1202" alt="Рабочая очередь с рекомендациями, ссылками на источники и личными отметками" loading="lazy">
-          <span aria-hidden="true">Увеличить ↗</span>
-        </button>
-        <figcaption><h3>Подборка рекомендаций</h3><p>Вакансии из разных запусков и случаи, где нужен ручной разбор.</p></figcaption>
-      </figure>
-      <figure class="screen">
-        <button class="screen-button" type="button" data-zoom="assets/registry-catalogue.webp" data-title="Каталог вакансий с панелью фильтров" aria-label="Увеличить изображение. Каталог вакансий с панелью фильтров">
-          <img src="assets/registry-catalogue.webp" width="1888" height="965" alt="Каталог вакансий с панелью фильтров" loading="lazy">
-          <span aria-hidden="true">Увеличить ↗</span>
-        </button>
-        <figcaption><h3>Поиск по накопленным вакансиям</h3><p>Каталог с фильтрами и примерами вакансий, по которым оценка завершена.</p></figcaption>
-      </figure>
-      <figure class="screen">
-        <button class="screen-button" type="button" data-zoom="assets/registry-dossier.webp" data-title="Досье вакансии с оценкой и личными действиями" aria-label="Увеличить изображение. Досье вакансии с оценкой и личными действиями">
-          <img src="assets/registry-dossier.webp" width="1888" height="533" alt="Досье вакансии с оценкой и личными действиями" loading="lazy">
-          <span aria-hidden="true">Увеличить ↗</span>
-        </button>
-        <figcaption><h3>Рекомендация и её основания</h3><p>Досье вакансии в управлении бизнес-процессами показывает рекомендацию, её основания и пробел в опыте.</p></figcaption>
-      </figure>
-      <figure class="screen">
-        <button class="screen-button" type="button" data-zoom="assets/registry-evidence.webp" data-title="Проверка требований по сохранённой оценке вакансии" aria-label="Увеличить изображение. Проверка требований по сохранённой оценке вакансии">
-          <img src="assets/registry-evidence.webp" width="1888" height="970" alt="Проверка требований по сохранённой оценке вакансии" loading="lazy">
-          <span aria-hidden="true">Увеличить ↗</span>
-        </button>
-        <figcaption><h3>На чём основан вывод</h3><p>На той же вакансии видно, какой опыт подтверждён и какая часть требования остаётся неподтверждённой.</p></figcaption>
-      </figure>
-      <figure class="screen">
-        <button class="screen-button" type="button" data-zoom="assets/registry-alternatives.webp" data-title="Альтернативные действия в ручном разборе" aria-label="Увеличить изображение ручного разбора">
-          <img src="assets/registry-alternatives.webp" width="1888" height="317" alt="Ручной разбор с двумя вариантами: адаптировать резюме и откликнуться или пропустить" loading="lazy">
-          <span aria-hidden="true">Увеличить ↗</span>
-        </button>
-        <figcaption><h3>Когда решение неоднозначно</h3><p>Если недостаточно оснований для однозначной рекомендации, система предлагает варианты действий, оставляя выбор пользователю.</p></figcaption>
-      </figure>
-        </div>
-        <p class="caption">Скриншоты действующего приложения. Данные обезличены и адаптированы для публикации.</p>
-      </div>
-    </section>
-    <section class="section wrap" id="architecture" aria-labelledby="architecture-title">
-      <h2 id="architecture-title">От прототипа к управляемой AI-системе</h2>
-      <div class="architecture comparison">
-        <article class="architecture-before">
-          <p class="eyebrow">Было</p>
-          <h3>Быстрый MVP</h3>
-          <ol class="prototype-flow" aria-label="Принцип работы прототипа"><li>Вакансия и опыт</li><li>Один запрос к AI</li><li>Рекомендация</li></ol>
-          <p class="architecture-result">Быстро проверил идею</p>
-          <p>Столкнулся со сложностью диагностики ошибок и развития оценки.</p>
-        </article>
-        <article class="emphasis">
-          <p class="eyebrow">Стало</p>
-          <h3>Компонентная система</h3>
-          <ul class="diagram-parts"><li>Профессиональный опыт</li><li>Перспективы прохождения отбора</li><li>Карьерная ценность</li><li>Практические условия</li></ul>
-          <div class="diagram-node">↓ Сборка итоговой рекомендации</div>
-          <p class="architecture-result">Получил управляемую архитектуру</p>
-          <p>Отдельные проверки качества, выбор моделей и повторное использование результатов.</p>
-        </article>
-        <article class="architecture-cost">
-          <h3>Компромисс</h3>
-          <p>Больше вызовов моделей и технологических зависимостей в обмен на управляемость качества и изменений.</p>
-        </article>
-        <article class="architecture-recovery"><span class="feature-icon" aria-hidden="true">↻</span><div><h3>Устойчивость к сбоям</h3><p>Незавершённую обработку можно возобновить без потери уже сохранённых совместимых результатов.</p></div></article>
-      </div>
-      <p class="caption">Концептуальная схема оценки и сборки рекомендации.</p>
-    </section>
-    <section class="section results" id="results" aria-labelledby="results-title">
-      <div class="wrap">
-        <h2 id="results-title">Качество и эффективность AI</h2>
-        <div class="research-grid">
-          <article class="paper">
-            <h3>Фокус на целевых вакансиях</h3>
-            <div class="metric"><strong>−44%</strong><small>вакансий для глубокого анализа</small></div>
-            <p class="case-comparison"><strong>18 → 10</strong><span>Сравнение на одной выборке из 50 вакансий</span></p>
-            <p>Первый эксперимент выявил ошибки отбора. Я разобрал спорные случаи, провёл диагностику и внедрил улучшенную версию фильтра с учётом выявленных рисков.</p>
-            <p class="study-note">Учтено восстановление технических ответов. Исходный порог риска не пройден. Итоговый ручной разбор не является независимым эталоном.</p>
-          </article>
-          <article class="paper">
-            <h3>Масштабируемость</h3>
-            <div class="metric"><strong>+71%</strong><small>вакансий на входе фильтра</small></div>
-            <dl class="case-pairs"><div><dt>Входной поток</dt><dd>439 → 750</dd></div><div><dt>Глубокая оценка</dt><dd>203 → 197</dd></div></dl>
-            <p class="study-note">При большем входном потоке объём глубокой оценки остался сопоставимым. Это наблюдение по двум разным запускам, причинный эффект фильтра не установлен.</p>
-          </article>
-          <article class="paper quality">
-            <div><h3>Технически корректно ≠ содержательно правильно</h3></div>
-            <div class="quality-metrics"><div><strong>30/30</strong><span>ответов прошли техническую проверку</span></div><div><strong>14/30</strong><span>содержали существенные смысловые ошибки</span></div></div>
-            <p>Исторический эксперимент, показавший необходимость содержательной проверки AI-ответов.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section class="section wrap" id="development" aria-labelledby="development-title">
-      <div class="section-intro"><h2 id="development-title">Как я организовал разработку с AI</h2><p>От продуктовых требований и архитектурных решений до реализации, тестирования и приёмки.</p></div>
-      <div class="skills-grid">
-        <article><span class="skill-symbol" aria-hidden="true">✳</span><h3>AI-агенты</h3><p>Разделяю постановку, реализацию, тестирование и инженерное ревью. Отдельно проверяю, что результат решает задачу пользователя.</p></article>
-        <article><strong class="skill-count">12</strong><h3>Собственных Agent Skills</h3><p>Рабочие процедуры для разработки, исследований, диагностики, ревью и приёмки.</p></article>
-        <article><span class="skill-symbol" aria-hidden="true">⊞</span><h3>Собственный плагин для ChatGPT</h3><p>Собрал в Vacancy Evaluator Toolkit пять процедур из библиотеки Agent Skills.</p></article>
-      </div>
-      <div class="tech-stack" aria-label="Технологии и инструменты">
-        <div><h3>AI-разработка</h3><ul class="tech-tags"><li><span class="tech-glyph" aria-hidden="true">≡</span>ChatGPT</li><li><span class="tech-glyph" aria-hidden="true">&lt;/&gt;</span>Codex</li><li><span class="tech-glyph" aria-hidden="true">›_</span>DeepSeek Harness</li></ul></div>
-        <div><h3>Приложение и данные</h3><ul class="tech-tags"><li><img class="python-logo" src="assets/tech/python-official.png" width="269" height="326" alt="">Python</li><li><span class="tech-glyph" aria-hidden="true">▤</span>SQLite</li><li><span class="tech-glyph" aria-hidden="true">▦</span>React</li><li><span class="tech-glyph" aria-hidden="true">↔</span>REST API</li></ul></div>
-        <div><h3>Модели и контроль качества</h3><ul class="tech-tags"><li><span class="tech-glyph" aria-hidden="true">◎</span>OpenRouter</li><li><span class="tech-glyph" aria-hidden="true">{ }</span>JSON Schema</li><li><span class="tech-glyph" aria-hidden="true">✓</span>Evals</li><li><span class="tech-glyph" aria-hidden="true">✓</span>GitHub Actions и CI</li></ul></div>
-      </div>
-      <aside class="next autonomy"><span class="feature-icon" aria-hidden="true">▦</span>
-        <div><p class="eyebrow">Следующий этап развития</p><h3>Автономная работа AI-агента</h3><p>Подборка рекомендаций регулярно обновляется без ручного запуска поиска и дополнительных действий пользователя.</p><p class="stage-status">В процессе внедрения</p></div>
-      </aside>
-    </section>
-  </main>
-  <footer class="section contacts" id="contacts">
-    <div class="wrap development"><div><h2>Даниил Тисленко</h2><p>Открыт к проектам на стыке бизнеса и технологий.</p></div><div class="contact-links"><a class="contact-primary" href="https://t.me/Dan_Tisl" target="_blank" rel="noopener noreferrer">Связаться в Telegram ↗</a><a class="contact-primary" href="https://spb.hh.ru/resume/7a12b406ff111500c10039ed1f3956776a5561" target="_blank" rel="noopener noreferrer">Посмотреть резюме ↗</a><span class="contact-secondary"><a href="https://www.linkedin.com/in/%D0%B4%D0%B0%D0%BD%D0%B8%D0%B8%D0%BB-%D1%82%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE-1090001b0/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/daniil-tislenko" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span><small>Доступ к резюме на HeadHunter зависит от настроек видимости и авторизации.</small></div></div>
-  </footer>
+<header id="top" class="wrap"><a class="brand" href="#top"><img src="assets/favicon.svg" width="38" alt="">Vacancy Evaluator</a>
+<nav><a href="#product">Продукт</a><a href="#development">Разработка</a><a href="#search">Поиск</a><a href="#architecture">Архитектура</a><a href="#results">Качество</a></nav>
+<a class="resume" href="https://spb.hh.ru/resume/7a12b406ff111500c10039ed1f3956776a5561" target="_blank" rel="noopener noreferrer">Резюме ↗</a><a href="#contacts">Связаться ↓</a></header>
+<main>
+<section class="hero wrap"><div><div class="tag">Продуктовый кейс · Даниил Тисленко</div><strong>AI Project Management · Business Operations</strong>
+<h1>Vacancy Evaluator</h1><div class="slogan">Больше карьерных возможностей. Более обоснованные решения.</div>
+<p>Локальный AI-продукт для поиска вакансий, оценки профессионального соответствия и работы с рекомендациями. Создал для собственного поиска работы и использую на практике.</p><aside><div class="tag">Мой вклад</div>Определил требования к продукту, разработал методологию оценки, спроектировал архитектуру и организовал разработку с AI-агентами — от первоначальной идеи до приёмки работающего приложения.</aside>
+<div class="actions"><a class="btn" href="#product">Посмотреть продукт ↓</a><a class="btn white" href="https://spb.hh.ru/resume/7a12b406ff111500c10039ed1f3956776a5561" target="_blank" rel="noopener noreferrer">Открыть резюме ↗</a><a href="#contacts">Связаться ↓</a></div></div>
+<figure><div class="tag">Рабочая очередь</div><button data-zoom="assets/registry-queue.webp" data-title="Рабочая очередь"><img src="assets/registry-queue.webp" alt="Увеличить рабочую очередь вакансий"></button>
+<figcaption>Реальный интерфейс · работодатели скрыты</figcaption></figure></section>
+<section id="product"><div class="wrap">
+<div class="tag">Продукт</div><h2>От поиска вакансий к обоснованным рекомендациям</h2>
+<p>Ручной поиск требует регулярно просматривать большие объёмы вакансий. При этом название должности не всегда отражает содержание работы, а перспективные позиции могут оставаться за пределами персональных рекомендаций.</p><p>Vacancy Evaluator объединяет поиск, фильтрацию и оценку вакансий в единый процесс.</p>
+<ol class="flow"><li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg>Поиск</li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20l-8 9v6l-4 2v-8Z"/></svg>Фильтрация</li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3Q9 11 2 12q7 1 8 9 1-8 8-9-7-1-8-9ZM19 2v6m-3-3h6"/></svg>AI-оценка</li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v18H4zM8 8h8m-8 4h8m-8 4h4"/></svg>Рекомендации</li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 19q6-7 12 0M12 8a3 3 0 1 1-6 0 3 3 0 1 1 6 0m3 3 2 2 5-6"/></svg>Решение пользователя</li></ol>
+<div class="three benefits"><div><b>Расширить поиск.</b> Находить вакансии за пределами персональных рекомендаций HeadHunter.</div><div><b>Оценивать по содержанию.</b> Сопоставлять реальные обязанности и требования с профессиональным опытом кандидата.</div><div><b>Объединить результаты.</b> Работать с вакансиями, оценками и личными решениями в одном пространстве.</div></div>
+<div class="pair"><div><div class="tag">Пример оценки</div><h3>Как AI обосновывает рекомендацию</h3><strong class="role">Вакансия в сфере управления бизнес-процессами</strong></div><aside>AI объясняет, на чём основана рекомендация. Решение об отклике принимает пользователь.</aside></div>
+<div class="sheet"><div><div class="tag">Требование работодателя</div>Анализировать и моделировать процессы, предлагать улучшения и оценивать их эффект.</div>
+<div><div class="tag">Подтверждённый опыт</div>Я анализировал, как устроены процессы, участвовал в проектировании изменений и управлял их внедрением.</div>
+<div><div class="tag">Что пока не подтверждено</div>Из описания опыта неясно, вёл ли я самостоятельно весь цикл моделирования и оптимизации процессов.</div>
+<div><div class="tag">Рекомендация</div>Адаптировать резюме и откликнуться.<span>Показать свой вклад в изменения и уточнить, за какие этапы я отвечал.</span></div></div>
+<small>Пример адаптирован для публикации. Ниже доступны обезличенные снимки приложения.</small>
+<div class="actions gallery"><button data-zoom="assets/registry-dossier.webp" data-title="Открыть исходную рекомендацию">Открыть исходную рекомендацию ↗</button><button data-zoom="assets/registry-evidence.webp" data-title="Проверка требований">Проверка требований ↗</button><button data-zoom="assets/registry-catalogue.webp" data-title="Каталог вакансий">Каталог вакансий ↗</button><button data-zoom="assets/registry-alternatives.webp" data-title="Альтернативные действия">Альтернативные действия ↗</button></div>
+</div></section>
+
+<section id="development"><div class="wrap">
+<div class="tag">Организация разработки</div><h2>Как я организовал разработку с AI</h2>
+<p>При работе с AI-агентами важно передавать контекст задачи, проверять результат и учитывать ограничения ресурсов.</p><p>Я разделил постановку задачи, проектирование, реализацию, инженерное ревью и приёмку.</p>
+<div class="diagram">
+<div class="owner"><b>Даниил Тисленко — автор продукта</b>Приоритеты, требования, архитектурные решения, критерии приёмки.</div>
+<div class="three tools"><div><div><img class="logo" src="assets/openai.svg" alt=""><img class="logo" src="assets/figma-color.svg" alt=""></div><b>Проектирование</b>ChatGPT — продукт, архитектура и методология. Figma — интерфейсы.</div><div><div><img class="logo" src="assets/codex-color.svg" alt=""></div><b>Реализация</b>Codex — разработка и тестирование.</div><div><div><img class="logo" src="assets/deepseek-color.svg" alt=""></div><b>Инженерное ревью</b>DeepSeek Harness — отдельная проверка реализации.</div></div>
+<div class="accept"><b>Авторская приёмка результата</b>Проверяю, соответствует ли результат требованиям и решает ли задачу пользователя.</div>
+<div class="loop">Если результат не соответствует требованиям, возвращаю задачу на доработку и проверяю ещё раз.</div></div>
+<h3>Стандартизация разработки</h3><div class="two outputs"><article><b>Agent Skills</b>Собственная библиотека рабочих процедур для разработки, исследований, диагностики, ревью и приёмки.</article><article><b>Vacancy Evaluator Toolkit</b>Собственный плагин для ChatGPT, объединяющий проектные процедуры из библиотеки Agent Skills.</article></div>
+<h3>Технологии и инструменты</h3><div class="two stack"><div><b>Приложение и данные</b><ul><li><img src="assets/tech/python.svg" alt="">Python</li><li><img src="assets/tech/react.svg" alt="">React</li><li><img src="assets/tech/sqlite.svg" alt="">SQLite</li><li>REST API</li></ul></div><div><b>AI и контроль качества</b><ul><li><img src="assets/tech/openrouter.svg" alt="">OpenRouter</li><li>JSON Schema</li><li>Evals</li><li><img src="assets/tech/github.svg" alt="">GitHub Actions</li></ul></div></div>
+</div></section>
+
+<section id="search"><div class="wrap">
+<div class="tag">Поиск</div><h2>Управление полным циклом поиска</h2>
+<p>Пользователь задаёт критерии поиска, выбирает параметры AI-оценки и следит за ходом поиска и расходами.</p><div class="badge">Реальные экраны приложения · нажмите для увеличения</div>
+<div class="three screens"><article><div class="tag">01</div><h3 class="sub">Настройка</h3><p>Сохранённые параметры и лимит запросов. Конфигурация совместима, но проверка качества фильтра не пройдена.</p><button data-zoom="assets/04-saved-configuration.webp" data-title="Сохранённая конфигурация поиска"><img src="assets/04-saved-configuration.webp" width="1833" height="794" loading="lazy" alt="Увеличить — сохранённая конфигурация поиска"></button></article>
+<article><div class="tag">02</div><h3 class="sub">Запуск</h3><p>План разового поиска готов и ждёт подтверждения. До запуска можно проверить период и лимит запросов.</p><button data-zoom="assets/06-launch-plan.webp" data-title="План поиска до подтверждения"><img src="assets/06-launch-plan.webp" width="1844" height="802" loading="lazy" alt="Увеличить — план поиска до подтверждения"></button></article>
+<article><div class="tag">03</div><h3 class="sub">Контроль</h3><p>Запуск 16 декабря завершён с ошибками. Показаны известные расходы. Стоимость одного запроса неизвестна.</p><button data-zoom="assets/10-run-funnel.webp" data-title="Воронка обработки и известные расходы за 16 декабря"><img src="assets/10-run-funnel.webp" width="1883" height="974" loading="lazy" alt="Увеличить — воронка обработки и известные расходы за 16 декабря"></button><button class="reuse" data-zoom="assets/11-coverage-reuse.webp" data-title="Охват источника и повторное использование результатов AI">Охват поиска и переиспользование результатов оценки ↗</button></article></div>
+<aside class="warm">Я запускаю поиск вручную из приложения. После обработки просматриваю подборку вакансий с обоснованными рекомендациями и решаю, куда откликнуться.</aside>
+</div></section>
+
+<section id="architecture"><div class="wrap">
+<div class="tag">Архитектура</div><h2>От прототипа к управляемой AI-системе</h2>
+<p>Первый MVP позволил быстро проверить идею с помощью одного запроса к модели. Однако изменение отдельных критериев затрагивало всю оценку, усложняя диагностику ошибок и дальнейшее развитие продукта.</p>
+<div class="compare"><article><div class="tag">Было</div><h3 class="sub">MVP · один запрос к AI</h3>
+<div class="old"><div>Вакансия и профессиональный опыт</div><div>Один запрос к модели</div><div>Рекомендация</div></div>
+<b>Быстрая проверка идеи</b>Изменение критерия затрагивает всю оценку.</article>
+<article><div class="tag">Стало</div><h3 class="sub">Компонентная архитектура</h3>
+<div class="tree"><div class="model"><div class="analysis">Анализ требований вакансии</div>
+<div class="branches"><div>Профессиональное соответствие<span>Перспективы прохождения отбора</span></div><div>Карьерная ценность</div></div>
+</div><div class="inputs">
+<div>Результаты AI-оценки</div>
+<div class="rules">Практические условия<span>По правилам на основе данных вакансии</span></div></div>
+<div class="owner">Сборка итоговой рекомендации</div></div>
+<p><b>Что даёт такое решение</b>Раздельная проверка компонентов, выбор моделей под конкретные задачи и повторное использование совместимых результатов.</p>При изменении критериев система пересчитывает только те части оценки, на которые они влияют.</article></div>
+<aside class="warm">Компоненты проще проверять и менять по отдельности. Цена этого решения — более сложная реализация и больше обращений к моделям.</aside></div></section>
+
+<div class="night"><section id="results"><div class="wrap">
+<div class="tag">Качество AI</div><h2>Качество и эффективность AI</h2>
+<p>Для глубокой оценки важна корректность интерпретации профессионального опыта. Для предварительного фильтра — способность исключать нерелевантные вакансии, не пропуская перспективные.</p><div class="two cases">
+<article><div class="tag">Задача</div><h3 class="sub">Проверка качества AI-оценки</h3><p>Проверить пригодность модели для профессиональной оценки.</p>
+<div class="metrics"><div><b>30/30</b> ответов в нужном формате<i style="--value:100%"></i></div><div><b>14/30</b> ответов с существенными ошибками по смыслу<i style="--value:46.67%"></i></div></div>
+<div class="decision"><div class="tag">Решение</div>Я решил не поручать модели самостоятельную оценку без проверки того, как она трактует опыт кандидата.</div>
+<small>В этом эксперименте я проверил шесть примеров по пять раз. По этим данным нельзя судить о частоте ошибок в текущей системе.</small></article>
+<article><div class="tag">Задача</div><h3 class="sub">Оптимизация фильтрации вакансий</h3><p>Уменьшить объём обработки нерелевантных вакансий без потери перспективных.</p>
+<div class="metrics"><div><b>−44%</b> вакансий для глубокой оценки</div><div><b>18 → 10</b> вакансий из 50</div></div>
+<div class="bars"><span>Было · 18</span><i style="--value:100%"></i><span>Стало · 10</span><i style="--value:55.56%"></i></div>
+<div class="decision"><div class="tag">Решение</div>Первая проверка выявила ошибки отбора. Я разобрал спорные случаи и решил внедрить новую версию, хотя риск пропустить подходящую вакансию сохранился.</div>
+<small>Обе версии проверяли на одних и тех же 50 вакансиях. После сбоя обработку восстановили. Фильтр не прошёл первоначальную проверку риска пропусков. Мой разбор не заменяет независимую оценку. По числу отобранных вакансий нельзя судить об экономии или точности.</small></article></div></div></section>
+</div></main>
+<footer class="night" id="contacts"><div class="wrap pair"><div><div class="tag">Контакты</div><h2>Даниил Тисленко</h2><strong>AI Project Management · Business Operations</strong><p>Управляю технологическими проектами, объединяя бизнес-задачи, процессы, данные и AI.</p></div>
+<div><div class="actions"><a class="btn" href="https://spb.hh.ru/resume/7a12b406ff111500c10039ed1f3956776a5561" target="_blank" rel="noopener noreferrer">Открыть резюме ↗</a><a class="btn white" href="https://t.me/Dan_Tisl" target="_blank" rel="noopener noreferrer"><img class="logo" src="assets/telegram.svg" alt="">Написать в Telegram ↗</a></div>
+<div class="actions"><a href="https://www.linkedin.com/in/%D0%B4%D0%B0%D0%BD%D0%B8%D0%B8%D0%BB-%D1%82%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE-1090001b0/" target="_blank" rel="noopener noreferrer"><img class="logo" src="assets/linkedin.svg" alt="">LinkedIn ↗</a><a href="https://github.com/daniil-tislenko" target="_blank" rel="noopener noreferrer"><img class="logo" src="assets/github.svg" alt="">GitHub ↗</a></div><small>Доступ к резюме на HeadHunter зависит от настроек видимости и авторизации.</small></div></div>
+<div class="wrap credit">2026 <a href="#top">Vacancy Evaluator ↑</a></div></footer>
   <dialog class="lightbox" aria-labelledby="lightbox-title" id="lightbox">
     <div class="lightbox-inner"><div class="lightbox-toolbar"><strong id="lightbox-title">Экран приложения</strong><a id="lightbox-open" href="assets/registry-queue.webp" target="_blank" rel="noopener">Открыть файл ↗</a><button id="lightbox-close" type="button" aria-label="Закрыть изображение" autofocus>✕</button></div><div class="lightbox-image-region" tabindex="0" role="region" aria-label="Изображение с прокруткой"><img id="lightbox-image" alt=""></div></div>
   </dialog>
